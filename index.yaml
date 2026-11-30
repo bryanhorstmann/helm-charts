@@ -2,6 +2,15 @@ apiVersion: v1
 entries:
   home-media-chart:
   - apiVersion: v2
+    created: "2026-11-30T10:15:56.392987795Z"
+    description: A Helm chart for Kubernetes
+    digest: 5ad9a5d5f0f4d806d317281a7d8fe0761433de941ff8c37588e7acf8cbc472ce
+    name: home-media-chart
+    type: application
+    urls:
+    - https://github.com/bryanhorstmann/helm-charts/releases/download/home-media-chart-0.12.0/home-media-chart-0.12.0.tgz
+    version: 0.12.0
+  - apiVersion: v2
     created: "2026-09-20T18:54:06.528225353Z"
     description: A Helm chart for Kubernetes
     digest: 39fcfb5a740c3b9f77e712d0bbb8e8079ef77abfd5f21f6e9ea31c249876afce
@@ -118,4 +127,4 @@ entries:
     urls:
     - https://github.com/bryanhorstmann/helm-charts/releases/download/home-media-chart-0.2.0/home-media-chart-0.2.0.tgz
     version: 0.2.0
-generated: "2026-09-20T18:54:06.528341429Z"
+generated: "2026-11-30T10:15:56.393051229Z"
