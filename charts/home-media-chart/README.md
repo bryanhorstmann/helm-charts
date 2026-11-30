@@ -1,6 +1,6 @@
 # home-media-chart
 
-![Version: 0.11.0](https://img.shields.io/badge/Version-0.11.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.12.0](https://img.shields.io/badge/Version-0.12.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 A Helm chart for Kubernetes
 
@@ -13,6 +13,7 @@ A Helm chart for Kubernetes
 | cronJobs | object | `{}` | A map of CronJob objects to create, keyed by a suffix appended to the release name. See values.yaml for an example of the object |
 | env | object | `{}` | A map of environment variables to set in the container |
 | hostNetwork | bool | `false` | Host networking requested for this pod. Use the host's network namespace |
+| hostPID | bool | `false` | Share the host's process namespace, so the container sees every process on the node |
 | image.repository | string | `"nginx"` | Repository to use for the deployment |
 | image.tag | string | `""` | Image tag to use for the deployment |
 | imagePullSecrets | list | `[]` | Image pull secrets for private registries, e.g. [{name: ghcr-pull}]. Attached to the created ServiceAccount (requires serviceAccount.create) |
